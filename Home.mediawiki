@@ -1,6 +1,6 @@
 == Introduction ==
 
-This is the home page for the gluster file system plugin for hadoop. This plugin intends to be a drop in replacement for any applications which rely on the hadoop FileSystem for functionality (note - this is not limited to hadoop mapreduce, as there are many libraries, including apache HBase and Berkeley's Sparq, which also rely on the FileSystem interface for distributed storage).
+This is the home page for the gluster file system plugin for hadoop. This plugin intends to be a drop in replacement for any applications which rely on the hadoop FileSystem for functionality (note - this is not limited to hadoop mapreduce, as there are many libraries, including apache HBase and Berkeley's Spark, which also rely on the FileSystem interface for distributed storage).
 
 == Background ==
 
